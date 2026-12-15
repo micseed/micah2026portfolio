@@ -1,0 +1,249 @@
+{
+  "info": {
+    "_postman_id": "a91837f4-d2e8-4695-9b93-875f63198f12",
+    "name": "ADS133 Portfolio WCMS - REST API",
+    "description": "Full CRUD RESTful API endpoints for the ADS 133 Portfolio WCMS.\nSupports GET (all and single), POST (create), PUT (update), and DELETE (remove).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. GET All Projects",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost/ADS133Portfolio_WCMS/api/projects.php",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ADS133Portfolio_WCMS",
+            "api",
+            "projects.php"
+          ]
+        },
+        "description": "Retrieves the complete list of portfolio showcase projects."
+      },
+      "response": []
+    },
+    {
+      "name": "2. GET Single Project by ID",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost/ADS133Portfolio_WCMS/api/projects.php?id=1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ADS133Portfolio_WCMS",
+            "api",
+            "projects.php"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "1"
+            }
+          ]
+        },
+        "description": "Retrieves detailed information for a single project by its unique ID."
+      },
+      "response": []
+    },
+    {
+      "name": "3. GET Projects Filtered by Category",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost/ADS133Portfolio_WCMS/api/projects.php?category=webapp",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ADS133Portfolio_WCMS",
+            "api",
+            "projects.php"
+          ],
+          "query": [
+            {
+              "key": "category",
+              "value": "webapp"
+            }
+          ]
+        },
+        "description": "Filters projects by category slug (e.g. webapp or uiux)."
+      },
+      "response": []
+    },
+    {
+      "name": "4. GET Search Projects",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost/ADS133Portfolio_WCMS/api/projects.php?search=SARO",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ADS133Portfolio_WCMS",
+            "api",
+            "projects.php"
+          ],
+          "query": [
+            {
+              "key": "search",
+              "value": "SARO"
+            }
+          ]
+        },
+        "description": "Performs keyword search across project titles, summaries, clients, and tech stack."
+      },
+      "response": []
+    },
+    {
+      "name": "5. POST Create New Project",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Cloud Fleet Analytics Dashboard\",\n  \"category\": \"Web Applications\",\n  \"category_slug\": \"webapp\",\n  \"year\": \"2026\",\n  \"client\": \"Logistics Enterprise Inc.\",\n  \"role\": \"Full Stack Architect\",\n  \"summary\": \"Enterprise GPS telematics and vehicle telemetry monitoring suite.\",\n  \"description\": \"Real-time vehicle tracking platform offering route telemetry, fuel economy analysis, and predictive driver dispatching.\",\n  \"challenge\": \"Disparate vehicle telemetry sensors caused data fragmentation and delayed delivery dispatches.\",\n  \"solution\": \"Constructed unified REST microservices with WebSocket live streams and responsive dispatch dashboards.\",\n  \"technologies\": [\"PHP\", \"MySQL\", \"JavaScript\", \"Tailwind CSS\", \"REST API\"],\n  \"demo_url\": \"https://github.com/micseed\",\n  \"github_url\": \"https://github.com/micseed\",\n  \"is_featured\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/ADS133Portfolio_WCMS/api/projects.php",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ADS133Portfolio_WCMS",
+            "api",
+            "projects.php"
+          ]
+        },
+        "description": "Creates a new project record in the portfolio database and persistent JSON storage."
+      },
+      "response": []
+    },
+    {
+      "name": "6. PUT Update Existing Project",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"DICT SARO Management Portal (Enterprise Edition)\",\n  \"summary\": \"Updated allotment tracking system with streamlined biometric approval workflows.\",\n  \"year\": \"2026\",\n  \"technologies\": [\"PHP\", \"MySQL\", \"JavaScript\", \"Tailwind CSS\", \"REST API\"]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/ADS133Portfolio_WCMS/api/projects.php?id=1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ADS133Portfolio_WCMS",
+            "api",
+            "projects.php"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "1"
+            }
+          ]
+        },
+        "description": "Updates an existing project record by ID."
+      },
+      "response": []
+    },
+    {
+      "name": "7. DELETE Project",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost/ADS133Portfolio_WCMS/api/projects.php?id=6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "ADS133Portfolio_WCMS",
+            "api",
+            "projects.php"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "6"
+            }
+          ]
+        },
+        "description": "Permanently deletes a project record by its unique ID."
+      },
+      "response": []
+    }
+  ]
+}
+

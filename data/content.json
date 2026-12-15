@@ -1,0 +1,134 @@
+{
+    "hero": {
+        "name": "Micah Sedigo",
+        "role_headline": "Web Developer & UI/UX Designer",
+        "intro": "Hello ! I'm Micah Sedigo, a Web Developer & UI/UX Designer.",
+        "bio": "I bridge the gap between robust server-side architecture and refined, human-centric user interfaces.",
+        "years_exp": "3+",
+        "years_label": "Years Experience",
+        "projects_count": "5",
+        "projects_label": "Projects Developed",
+        "location": "Zamboanga City, Philippines",
+        "availability": "Direct availability from Zamboanga City, Philippines",
+        "email": "micahsedigo200615@gmail.com",
+        "github": "https://github.com/micseed",
+        "linkedin": "https://www.linkedin.com/in/micah-sedigo-6b2926383?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "avatar": "assets/images/MicahSedigo_Photo.jpg"
+    },
+    "about": {
+        "bio_title": "Driven by Craftsmanship & Precision",
+        "bio_p1": "I specialize in building full-stack web applications that don't compromise on speed, accessibility, or visual elegance. From conceptualizing responsive interface workflows to optimizing database query executions in PHP and MySQL, I strive for clean, maintainable architecture.",
+        "bio_p2": "Currently expanding my expertise in progressive UI frameworks to deliver digital experiences that delight users and scale seamlessly.",
+        "principles": [
+            "Clean Architecture",
+            "High Performance First",
+            "Accessible & Responsive",
+            "Secure by Design"
+        ],
+        "key_tech": [
+            "PHP",
+            "MySQL",
+            "JavaScript",
+            "HTML5 & CSS3",
+            "Tailwind CSS",
+            "Git & GitHub"
+        ]
+    },
+    "skills": [
+        {
+            "id": 1,
+            "slug": "frontend",
+            "title": "Frontend Engineering",
+            "subtitle": "UI, UX & Interactivity",
+            "skills": [
+                "HTML5 / Semantic Markup",
+                "Modern CSS3 & Grid",
+                "JavaScript",
+                "Responsive Web Design",
+                "Tailwind CSS"
+            ]
+        },
+        {
+            "id": 2,
+            "slug": "backend",
+            "title": "Backend & Database",
+            "subtitle": "Data, Logic & Security",
+            "skills": [
+                "PHP",
+                "MySQL & MariaDB",
+                "PDO Prepared Statements",
+                "Session & Auth Tokens",
+                "CRUD Management"
+            ]
+        },
+        {
+            "id": 3,
+            "slug": "tools",
+            "title": "Tools & Best Practices",
+            "subtitle": "DevOps & Prototyping",
+            "skills": [
+                "Git / GitHub Versioning",
+                "XAMPP / Apache",
+                "VS Code & Extensions",
+                "Postman API Testing",
+                "Figma Wireframing"
+            ]
+        }
+    ],
+    "experience": [
+        {
+            "id": 1,
+            "tag": "Internship",
+            "title": "Web Developer Intern",
+            "year": "2026",
+            "org": "Department of Information and Communications Technology (DICT)",
+            "location": "Barangay Talon-Talon, Zamboanga City",
+            "duties": [
+                "Collaborated on government web systems, contributing to frontend interactivity and backend data flow.",
+                "Built and styled responsive page components using HTML5, modern CSS, JavaScript, and PHP.",
+                "Participated in code reviews and standardizing digital service delivery interfaces."
+            ]
+        },
+        {
+            "id": 2,
+            "tag": "Internship",
+            "title": "UI/UX Designer Intern",
+            "year": "2026",
+            "org": "Department of Information and Communications Technology (DICT)",
+            "location": "Barangay Talon-Talon, Zamboanga City",
+            "duties": [
+                "Formulated user flows, wireframes, and high-fidelity prototypes in Figma for digital government tools.",
+                "Conducted usability walkthroughs to ensure human-centered accessibility and intuitive navigation.",
+                "Created consistent visual design system tokens, typography scales, and interface component kits."
+            ]
+        }
+    ],
+    "education": {
+        "degree": {
+            "id": 1,
+            "tag": "Degree Program",
+            "badge": null,
+            "title": "Bachelor of Science in Computer Science",
+            "year": "Undergraduate",
+            "org": "Western Mindanao State University",
+            "location": "Normal Road, Barangay Baliwasan, Zamboanga City",
+            "points": [
+                "Comprehensive study of software engineering principles, algorithms, data structures, and database systems.",
+                "Active involvement in web development coursework, interface design research, and computer systems architecture."
+            ]
+        },
+        "achievement": {
+            "id": 2,
+            "tag": "Hackathon Achievement",
+            "badge": "🏆 Hackathon Achievement",
+            "title": "Champion — \"Build With A.I Hackathon\"",
+            "year": "2026",
+            "org": "Google Developer Groups Zamboanga",
+            "location": "KCC Mall de Zamboanga, Zamboanga City",
+            "points": [
+                "Awarded 1st Place Champion for developing an innovative artificial intelligence solution addressing community workflow challenges.",
+                "Engineered an interactive product prototype under competitive time constraints, presenting to technical judges and industry leaders."
+            ]
+        }
+    }
+}
