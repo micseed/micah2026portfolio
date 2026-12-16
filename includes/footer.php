@@ -11,9 +11,6 @@
         <p class="footer-copy">
           &copy; <?php echo date('Y'); ?> <strong>Micah Sedigo</strong>. All rights reserved.
         </p>
-        <p style="font-size: var(--text-xs); color: var(--text-muted); margin-top: 0.35rem;">
-          ADS 133 - Web Content Management System Portfolio Project
-        </p>
       </div>
 
       <div style="display:flex; align-items:center; gap: 1.5rem;">

@@ -84,7 +84,6 @@ if ($request_method === 'POST') {
         <div class="form-group">
           <label for="password" class="form-label">Password</label>
           <input type="password" id="password" name="password" class="form-control" placeholder="••••••••" required>
-          <p style="font-size: 0.7rem; color: var(--text-muted); margin-top: 0.35rem;">Default Demo Password: <code>admin123</code></p>
         </div>
 
         <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 1rem;">
