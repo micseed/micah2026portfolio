@@ -7,11 +7,12 @@
  * so the portfolio works immediately out of the box even before database setup!
  */
 
-// Database Configuration (Customize for your local environment, e.g. XAMPP)
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');
-define('DB_PASS', '');
-define('DB_NAME', 'portfolio_wcms');
+// Database Configuration (Reads from environment variables in production, falls back to local XAMPP)
+define('DB_HOST', getenv('DB_HOST') !== false ? getenv('DB_HOST') : 'localhost');
+define('DB_PORT', getenv('DB_PORT') !== false ? getenv('DB_PORT') : '3306');
+define('DB_USER', getenv('DB_USER') !== false ? getenv('DB_USER') : 'root');
+define('DB_PASS', getenv('DB_PASS') !== false ? getenv('DB_PASS') : '');
+define('DB_NAME', getenv('DB_NAME') !== false ? getenv('DB_NAME') : 'portfolio_wcms');
 
 /**
  * Returns a PDO database connection if available, or null on failure.
@@ -23,12 +24,23 @@ function get_db_connection() {
     }
 
     try {
-        $dsn = "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=utf8mb4";
+        $dsn = "mysql:host=" . DB_HOST . ";port=" . DB_PORT . ";dbname=" . DB_NAME . ";charset=utf8mb4";
         $options = [
             PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
             PDO::ATTR_EMULATE_PREPARES   => false,
         ];
+
+        // Enable TLS/SSL for cloud MySQL providers like TiDB Cloud (port 4000)
+        if (DB_PORT === '4000' || getenv('DB_SSL') === 'true') {
+            $caPath = getenv('DB_SSL_CA') ?: '/etc/ssl/certs/ca-certificates.crt';
+            if (defined('PDO::MYSQL_ATTR_SSL_CA') && file_exists($caPath)) {
+                $options[PDO::MYSQL_ATTR_SSL_CA] = $caPath;
+            } elseif (defined('PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT')) {
+                $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = false;
+            }
+        }
+
         $pdo = new PDO($dsn, DB_USER, DB_PASS, $options);
         return $pdo;
     } catch (PDOException $e) {
