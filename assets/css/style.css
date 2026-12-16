@@ -1729,6 +1729,110 @@ textarea.form-control {
 }
 
 @media (max-width: 640px) {
+  .d-none-sm,
+  .d-none-xs {
+    display: none !important;
+  }
+
+  .brand-logo {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .header-actions {
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+
+  .theme-choice-btn {
+    padding: 0.4rem 0.55rem;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  .hero-section {
+    padding-top: calc(var(--header-height) + 2rem);
+    padding-bottom: 3rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 8vw, 2.5rem);
+  }
+
+  .hero-description {
+    font-size: var(--text-base);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .avatar-frame {
+    width: 100%;
+    max-width: 280px;
+    height: 320px;
+  }
+
+  .floating-chip.chip-top-left {
+    left: 8px;
+    top: 10px;
+    padding: 0.45rem 0.75rem;
+  }
+
+  .floating-chip.chip-bottom-right {
+    right: 8px;
+    bottom: 10px;
+    padding: 0.45rem 0.75rem;
+  }
+
+  .bento-section,
+  .skills-section,
+  .projects-section,
+  .timeline-section,
+  .contact-section {
+    padding: 3.25rem 0;
+  }
+
+  .section-title {
+    font-size: clamp(1.65rem, 6vw, 2.25rem);
+  }
+
+  .bento-card,
+  .timeline-content-card,
+  .contact-card-info,
+  .contact-form-card {
+    padding: 1.25rem;
+  }
+
+  .timeline-spine {
+    padding-left: 1.75rem;
+  }
+
+  .timeline-spine::before {
+    left: 9px;
+  }
+
+  .timeline-node {
+    left: -1.75rem;
+    width: 20px;
+    height: 20px;
+  }
+
+  .filter-tabs,
+  .timeline-nav-pills {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
   .hero-stats-row {
     flex-direction: column;
     gap: 1.25rem;
