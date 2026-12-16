@@ -1737,6 +1737,7 @@ textarea.form-control {
   .brand-logo {
     white-space: nowrap;
     flex-shrink: 0;
+    font-size: 1.25rem;
   }
 
   .header-actions {
@@ -1746,6 +1747,10 @@ textarea.form-control {
 
   .theme-choice-btn {
     padding: 0.4rem 0.55rem;
+  }
+
+  .mobile-nav-drawer {
+    width: min(300px, 85vw);
   }
 
   .container {

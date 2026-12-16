@@ -144,18 +144,24 @@ $active_admin_tab = $active_admin_tab ?? 'projects';
 
 <script>
   (function () {
-    var toggle = document.getElementById('adminMobileToggle');
-    var sidebar = document.getElementById('adminSidebar');
-    if (toggle && sidebar) {
-      toggle.addEventListener('click', function (e) {
+    document.addEventListener('click', function (e) {
+      var toggle = e.target.closest('#adminMobileToggle');
+      var sidebar = document.getElementById('adminSidebar');
+      if (!sidebar) return;
+
+      if (toggle) {
+        e.preventDefault();
         e.stopPropagation();
-        sidebar.classList.toggle('open');
-      });
-      document.addEventListener('click', function (e) {
-        if (!sidebar.contains(e.target) && !toggle.contains(e.target)) {
-          sidebar.classList.remove('open');
-        }
-      });
-    }
+        var isOpen = sidebar.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        return;
+      }
+
+      if (sidebar.classList.contains('open') && !sidebar.contains(e.target)) {
+        sidebar.classList.remove('open');
+        var btn = document.getElementById('adminMobileToggle');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
+    });
   })();
 </script>
